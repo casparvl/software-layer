@@ -38,7 +38,7 @@ COMMIT_RE = re.compile(r'^Commit SHA: `?([0-9a-f]{40})`?')
 JOB_ROW_RE = re.compile(r'^\|[^|]*\|(submitted|received|released|running|finished)\|(.*)\|\s*$')
 
 # maximum length of the summary of a check run
-MAX_SUMMARY_LENGTH = 65535
+MAX_SUMMARY_LENGTH = 5000
 
 # states, in the order in which they are listed in the summary
 STATES = ['failed', 'missing', 'building', 'older', 'current']
