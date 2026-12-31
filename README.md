@@ -59,3 +59,4 @@ See [LICENSE](https://github.com/EESSI/software-layer/blob/main/LICENSE) for mor
 
 SPDX-License-Identifier: GPL-2.0-only
 <!-- test of the build overview for a PR without easystack changes -->
+# foo
