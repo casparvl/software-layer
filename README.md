@@ -58,3 +58,4 @@ The software in this repository is distributed under the terms of the
 See [LICENSE](https://github.com/EESSI/software-layer/blob/main/LICENSE) for more information.
 
 SPDX-License-Identifier: GPL-2.0-only
+<!-- test of the build overview for a PR without easystack changes -->
